@@ -6,6 +6,18 @@
         <description>Most recent updates for StageView</description>
         <language>en</language>
         <item>
+            <title>Version 1.5.0</title>
+            <pubDate>Fri, 04 Dec 2026 14:16:00 -0600</pubDate>
+            <sparkle:version>36</sparkle:version>
+            <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+            <enclosure
+                url="https://github.com/gjmoseley-eng/StageView-releases/releases/download/v1.5.0/StageView-1.5.0.zip"
+                sparkle:edSignature="qGJKHxvKi5b52J3FCT9ft88xp90fDJK4hvQatpt3cKeRI+wlduu1otNIBSPVoBzHygOlyh/zIpn5ZGRs0oDRCQ=="
+                length="5898100"
+                type="application/octet-stream" />
+        </item>
+        <item>
             <title>Version 1.4.0</title>
             <pubDate>Fri, 04 Dec 2026 11:46:34 -0600</pubDate>
             <sparkle:version>14</sparkle:version>
