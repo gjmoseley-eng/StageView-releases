@@ -11,6 +11,15 @@
             <sparkle:version>61</sparkle:version>
             <sparkle:shortVersionString>1.8.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<h3>New</h3>
+<ul>
+<li><strong>Switch Lives from the Live side.</strong> Click the connection at the top left to see This Mac and every computer you've connected to before, with a green dot by the ones whose Live is answering. Pick one to switch. If Live is answering where you are now, StageView asks first.</li>
+<li><strong>Find on Network</strong> in the same list looks for a computer it hasn't seen yet. Right-click a computer to remove it from the list.</li>
+<li>The top left shows the computer's name (This Mac, or a name like Nashs MacBook Pro) over the connection status, instead of a cut-off address.</li>
+<li><strong>Check for Updates</strong> moved from Settings, Live to Settings, About.</li>
+</ul>
+]]></description>
             <enclosure
                 url="https://github.com/gjmoseley-eng/StageView-releases/releases/download/v1.8.0/StageView-1.8.0.zip"
                 sparkle:edSignature="oH1mEDxp8N8hSgNMYeUVmKY+cvfvhx10yDGwEL+rdZoaeJlPpP9KlS7Giu1L0+COAuddEBsO6yevOhqKsJKBAw=="
