@@ -17,6 +17,13 @@
 <ul>
 <li><strong>A Help menu</strong> with the User Manual, FAQ and Release Notes. They open on blackmilestudios.com and tell you if your copy is older than the version they describe.</li>
 </ul>
+<h3>Also in 1.8.0</h3>
+<ul>
+<li><strong>Switch Lives from the Live side.</strong> Click the connection at the top left to see This Mac and every computer you've connected to before, with a green dot by the ones whose Live is answering. Pick one to switch. If Live is answering where you are now, StageView asks first.</li>
+<li><strong>Find on Network</strong> in the same list looks for a computer it hasn't seen yet. Right-click a computer to remove it from the list.</li>
+<li>The top left shows the computer's name (This Mac, or the other computer's name) over the connection status, instead of a cut-off address.</li>
+<li><strong>Check for Updates</strong> moved from Settings, Live to Settings, About.</li>
+</ul>
 ]]></description>
             <enclosure
                 url="https://github.com/gjmoseley-eng/StageView-releases/releases/download/v1.8.1/StageView-1.8.1.zip"
