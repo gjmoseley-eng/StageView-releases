@@ -6,6 +6,25 @@
         <description>Most recent updates for StageView</description>
         <language>en</language>
         <item>
+            <title>Version 1.8.1</title>
+            <pubDate>Tue, 08 Dec 2026 11:58:00 -0600</pubDate>
+            <sparkle:version>62</sparkle:version>
+            <sparkle:shortVersionString>1.8.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+            <sparkle:fullReleaseNotesLink>https://blackmilestudios.com/stageview/release-notes</sparkle:fullReleaseNotesLink>
+            <description><![CDATA[
+<h3>New</h3>
+<ul>
+<li><strong>A Help menu</strong> with the User Manual, FAQ and Release Notes. They open on blackmilestudios.com and tell you if your copy is older than the version they describe.</li>
+</ul>
+]]></description>
+            <enclosure
+                url="https://github.com/gjmoseley-eng/StageView-releases/releases/download/v1.8.1/StageView-1.8.1.zip"
+                sparkle:edSignature="ax3rM8X3WmZjzTzoJwWlCy0tsnyARZE16U44+Bi6FrIyOzVVmK+BPDxVV03CAQ8aSNvDo/oQhbeDhALUliFTDA=="
+                length="6259612"
+                type="application/octet-stream" />
+        </item>
+        <item>
             <title>Version 1.8.0</title>
             <pubDate>Tue, 08 Dec 2026 11:35:00 -0600</pubDate>
             <sparkle:version>61</sparkle:version>
