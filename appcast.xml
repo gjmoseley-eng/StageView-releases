@@ -6,6 +6,28 @@
         <description>Most recent updates for StageView</description>
         <language>en</language>
         <item>
+            <title>Version 1.9.0</title>
+            <pubDate>Wed, 09 Dec 2026 09:27:00 -0600</pubDate>
+            <sparkle:version>63</sparkle:version>
+            <sparkle:shortVersionString>1.9.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+            <sparkle:fullReleaseNotesLink>https://blackmilestudios.com/stageview/release-notes</sparkle:fullReleaseNotesLink>
+            <description><![CDATA[
+<h3>Changed</h3>
+<ul>
+<li><strong>No more start screen.</strong> StageView opens straight into the session, on the Live it used last time (This Mac the first time), and the set loads by itself once Live answers.</li>
+<li>Until then, the setlist shows the StageView logo, which computer it's waiting for, and two buttons: <strong>Choose Another Computer</strong> (the Live switcher) and <strong>Charts Only</strong>.</li>
+<li><strong>Charts Only</strong> is also in the Live switcher, beside Find on Network. While Live is answering, it asks first.</li>
+<li>Back is gone from the bottom bar and from Charts Only, and so is Settings, Live, Connect when StageView opens, since StageView now always connects when it opens. To type another computer's address, use Settings, Live.</li>
+</ul>
+]]></description>
+            <enclosure
+                url="https://github.com/gjmoseley-eng/StageView-releases/releases/download/v1.9.0/StageView-1.9.0.zip"
+                sparkle:edSignature="EDd0aMFsZOdNDqwrhlxr5pbS1dcgbh8WRqeMTKpNUS3Yf4Ctz7YKJwuSHKp6nI9F+ol7LnyCXIF1R1f3YG3SCg=="
+                length="6203843"
+                type="application/octet-stream" />
+        </item>
+        <item>
             <title>Version 1.8.1</title>
             <pubDate>Tue, 08 Dec 2026 11:58:00 -0600</pubDate>
             <sparkle:version>62</sparkle:version>
